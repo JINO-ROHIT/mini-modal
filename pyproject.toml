@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minimodal"
+version = "0.1.0"
+description = "Run Python functions on an AMD GPU worker"
+requires-python = ">=3.9"
+
+[project.scripts]
+minimodal = "minimodal.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+minimodal = ["worker.sh"]
