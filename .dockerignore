@@ -1,9 +1,0 @@
-**
-!src/
-!src/minimodal/
-!src/minimodal/worker.sh
-!src/minimodal/invoke.py
-!service/
-!service/*.py
-!service/Dockerfile
-service/._*
